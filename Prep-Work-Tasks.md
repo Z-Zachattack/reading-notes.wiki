@@ -8,9 +8,9 @@
 
 (X) [AI and Prompt Engineering](https://codefellows.github.io/common_curriculum/prework/201-prompt-engineering.md)
 
-( ) [Setup Your Lab Environment](https://codefellows.github.io/common_curriculum/prework/ops/setup-your-lab-environment)
+(*) [Setup Your Lab Environment](https://codefellows.github.io/common_curriculum/prework/ops/setup-your-lab-environment)
 
-( ) [Career: Professional Competency Self-Assessment](https://docs.google.com/forms/d/e/1FAIpQLSenWXMwGGjzgDsXwCi3hw0eJ4oLNPMbdJIP1OGdULMrpYQn9w/viewform)
+(*) [Career: Professional Competency Self-Assessment](https://docs.google.com/forms/d/e/1FAIpQLSenWXMwGGjzgDsXwCi3hw0eJ4oLNPMbdJIP1OGdULMrpYQn9w/viewform)
 
 ( ) [Career: Emotional Intelligence](https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment)
 
