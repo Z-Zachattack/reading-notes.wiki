@@ -6,7 +6,7 @@
 
 (X) [Prep: Setup Your AWS Account](https://codefellows.github.io/common_curriculum/prework/ops/account-setup-aws)
 
-( ) [AI and Prompt Engineering](https://codefellows.github.io/common_curriculum/prework/201-prompt-engineering.md)
+(X) [AI and Prompt Engineering](https://codefellows.github.io/common_curriculum/prework/201-prompt-engineering.md)
 
 ( ) [Setup Your Lab Environment](https://codefellows.github.io/common_curriculum/prework/ops/setup-your-lab-environment)
 
