@@ -1,4 +1,5 @@
  (X) [Create a Reading Notes Repo](https://codefellows.github.io/common_curriculum/prework/ops/setup-readings-ops)
+
  (X) [Git Practice](https://codefellows.github.io/code-201-guide/curriculum/prework/git)
  (*) [Prep: Setup Your Accounts](https://codefellows.github.io/common_curriculum/prework/setup-your-accounts)
  (X) [Prep: Setup Your AWS Account](https://codefellows.github.io/common_curriculum/prework/ops/account-setup-aws)
