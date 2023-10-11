@@ -19,7 +19,8 @@
 ( ) [Career: Prepare Your LinkedIn](https://codefellows.github.io/common_curriculum/career_coaching/201/prepare-your-linkedin)
 
 ( ) [Career: Social Media](https://codefellows.github.io/common_curriculum/career_coaching/201/prepare-your-social-media)
-Read the [Career Coaching Overview](https://codefellows.github.io/common_curriculum/career_coaching/)
+
+( ) Read the [Career Coaching Overview](https://codefellows.github.io/common_curriculum/career_coaching/)
 
 ( ) [Purchase Study Guide](https://codefellows.github.io/ops-201-guide/curriculum/prework/acquire-ITF-study-guide)
 
