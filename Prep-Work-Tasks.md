@@ -28,5 +28,4 @@ Read the [Career Coaching Overview](https://codefellows.github.io/common_curricu
 ( ) [Schedule CompTIA ITF+ Exam](https://codefellows.github.io/ops-201-guide/curriculum/prework/schedule-ITF-certification) once you have received your voucher.
 
 
-
- - Completed as far as I can, awaiting the Friday before class to be added to the required programs
+-Completed as far as I can, awaiting the Friday before class to be added to the required programs
