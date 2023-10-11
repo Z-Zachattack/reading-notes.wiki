@@ -12,7 +12,7 @@
 
 (*) [Career: Professional Competency Self-Assessment](https://docs.google.com/forms/d/e/1FAIpQLSenWXMwGGjzgDsXwCi3hw0eJ4oLNPMbdJIP1OGdULMrpYQn9w/viewform)
 
-( ) [Career: Emotional Intelligence](https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment)
+(X) [Career: Emotional Intelligence](https://codefellows.github.io/common_curriculum/career_coaching/201/emotional-intelligence-assessment)
 
 ( ) [Career: Update Your Resume](https://codefellows.github.io/common_curriculum/career_coaching/201/update-your-resume)
 
