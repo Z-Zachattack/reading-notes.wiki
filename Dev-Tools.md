@@ -3,6 +3,7 @@ _Begin with a statement addressing why this topic matters as it relates to what 
 
 ## Prompt Questions:
 _Answer each and every question or prompt presented in the assignment above._
+
 1. 
 
 2. 
