@@ -1,1 +1,1 @@
-![](https://photos.google.com/album/AF1QipPXBL6RTlDYdBHsKBMrzR8IjPgruU20L1Z-U3HE/photo/AF1QipNLDYaoYtjjjBIJ0LYYPScf6IhszS-tgs5UmGiH)
+![](https://dfarq.homeip.net/wp-content/uploads/2019/04/Windows_XP.jpg)
