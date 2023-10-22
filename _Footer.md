@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/15tM4zW7oX_L4mp5Bm-y4XujypWyNRAWs/view?usp=share_link)
+![](/BE7z)
