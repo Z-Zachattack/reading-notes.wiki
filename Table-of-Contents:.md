@@ -5,7 +5,7 @@
 
 ## Module 1 - Linux Diagnostics and IT Service Delivery:
 ### Reading Assignments:
-01. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/Seattle%E2%80%90ops%E2%80%90201d10:-Read:-Class-01)
+01. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/Backup-Your-System)
 02. [Dev Tools]
 03. [Issue tracking system]
 04. [Troubleshooting Techniques]
