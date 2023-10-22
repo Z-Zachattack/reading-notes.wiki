@@ -6,10 +6,10 @@
 ## Module 1 - Linux Diagnostics and IT Service Delivery:
 ### Reading Assignments:
 01. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/Backup-Your-System)
-02. [Dev Tools]
-03. [Issue tracking system]
-04. [Troubleshooting Techniques]
-05. [Windows Command Line Tools]
+02. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/Dev-Tools)
+03. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/Issue-tracking-system)
+04. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/Troubleshooting-Techniques)
+05. [Windows Command Line Tools](https://github.com/Z-Zachattack/reading-notes/wiki/Windows-Command-Line-Tools)
 
 ### Lab Assignments:
 01. [Backup/Import from .ova]
@@ -20,11 +20,11 @@
 
 ## Module 2 - Windows Diagnostics:
 ### Reading Assignments:
-06. [Windows Security Center](https://github.com/Z-Zachattack/reading-notes/wiki/Seattle%E2%80%90ops%E2%80%90201d10:-Read:-Class-01)
-07. [OS Upgrade and Remote Access]
-08. [System Log Analysis and Registry]
-09. [Workstation Deployment SOP]
-10. [Imaging, Backup, and Recovery]
+06. [Windows Security Center](https://github.com/Z-Zachattack/reading-notes/wiki/Windows-Security-Center)
+07. [OS Upgrade and Remote Access](https://github.com/Z-Zachattack/reading-notes/wiki/OS-Upgrade-and-Remote-Access)
+08. [System Log Analysis and Registry](https://github.com/Z-Zachattack/reading-notes/wiki/System-Log-Analysis-and-Registry)
+09. [Workstation Deployment SOP](https://github.com/Z-Zachattack/reading-notes/wiki/Workstation-Deployment-SOP)
+10. [Imaging, Backup, and Recovery](https://github.com/Z-Zachattack/reading-notes/wiki/Imaging,-Backup,-and-Recovery)
 
 ## Lab Assignments:
 06. [Firewalls and Windows Defender]
@@ -35,11 +35,11 @@
 
 ## Module 3 - Software, Networking, Virtualization & Cloud Computing:
 ### Reading Assignments:
-11. [Data Restoration, Startup Repair, and Secure Disposal]
-12. [Virtualizing a Router with pfSense]
-13. [Cloud Virtualization With AWS]
-14. [Malware Remediation Tools and Techniques]
-15. [Review]
+11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/Data-Restoration,-Startup-Repair,-and Secure-Disposal)
+12. [Virtualizing a Router with pfSense](https://github.com/Z-Zachattack/reading-notes/wiki/Virtualizing-a-Router-with-pfSense)
+13. [Cloud Virtualization With AWS](https://github.com/Z-Zachattack/reading-notes/wiki/Cloud-Virtualization-With-AWS)
+14. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/Malware-Remediation-Tools-and-Techniques)
+15. [Review](https://github.com/Z-Zachattack/reading-notes/wiki/Review)
 
 ### Lab Assignments:
 11. [Secure data repair and deletion]
