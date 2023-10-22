@@ -39,8 +39,8 @@
 11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/11.-Data-Restoration,-Startup-Repair,-and-Secure-Disposal)
 12. [Virtualizing a Router with pfSense](https://github.com/Z-Zachattack/reading-notes/wiki/12.-Virtualizing-a-Router-with-pfSense)
 13. [Cloud Virtualization With AWS](https://github.com/Z-Zachattack/reading-notes/wiki/13.-Cloud-Virtualization-With-AWS)\
-14.1. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/14.-Malware-Remediation-Tools-and-Techniques)\
-14.2. [Psychological Safety](https://github.com/Z-Zachattack/reading-notes/wiki/14.1.-Psychological-Safety)
+14.1. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/14.1.-Malware-Remediation-Tools-and-Techniques)\
+14.2. [Psychological Safety](https://github.com/Z-Zachattack/reading-notes/wiki/14.2.-Psychological-Safety)
 
 #### Lab Assignments:
 11. [Secure data repair and deletion]
