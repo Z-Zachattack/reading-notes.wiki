@@ -1,7 +1,8 @@
 ## Prep Work:
 
-01. [AI and Prompt Engineering](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-AI-and-Prompt-Engineering)
-02. [Git Practice](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-Git-Practice)
+01. [reading-notes](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-reading%E2%80%90notes)
+02. [AI and Prompt Engineering](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-AI-and-Prompt-Engineering)
+03. [Git Practice](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-Git-Practice)
 
 ## Module 01 - Linux Diagnostics and IT Service Delivery:
 #### Reading Assignments:
