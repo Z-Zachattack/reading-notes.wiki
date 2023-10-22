@@ -5,9 +5,9 @@
 
 ## Module 1 - Linux Diagnostics and IT Service Delivery:
 #### Reading Assignments:
-01. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/Backup-Your-System)
-02. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/Dev-Tools)
-03. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/Issue-tracking-system)
+01. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/1.-Backup-Your-System)
+02. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.-Dev-Tools)
+03. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/3.-Issue-tracking-system)
 04. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/Troubleshooting-Techniques)
 05. [Windows Command Line Tools](https://github.com/Z-Zachattack/reading-notes/wiki/Windows-Command-Line-Tools)
 
