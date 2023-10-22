@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1ZEXjM8w0RRnI5I19LKUg1l9isba-IQr9/view?usp=sharing)
+![](https://imgs.search.brave.com/bkQ_JcPk8VbO5ufWZxc9zuk_mEDCzhJojgseSzz1Q2s/rs:fit:500:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/dGVjaG5vbG9neS1u/ZXR3b3JrLWNvbm5l/Y3Rpb24tYmx1ZS1t/ZXNoLWJhbm5lcl8x/MDE3LTIzOTYyLmpw/Zz9zaXplPTYyNiZl/eHQ9anBn)
