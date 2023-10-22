@@ -35,7 +35,7 @@
 
 ## Module 3 - Software, Networking, Virtualization & Cloud Computing:
 ### Reading Assignments:
-11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/Data-Restoration,-Startup-Repair,-and Secure-Disposal)
+11. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/Data-Restoration,-Startup-Repair,-and-Secure-Disposal)
 12. [Virtualizing a Router with pfSense](https://github.com/Z-Zachattack/reading-notes/wiki/Virtualizing-a-Router-with-pfSense)
 13. [Cloud Virtualization With AWS](https://github.com/Z-Zachattack/reading-notes/wiki/Cloud-Virtualization-With-AWS)
 14. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/Malware-Remediation-Tools-and-Techniques)
