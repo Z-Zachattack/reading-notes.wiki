@@ -1,1 +1,1 @@
-![](https://gdurl.com/BE7z/download)
+![](https://gdurl.com/BE7z)
