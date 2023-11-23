@@ -7,7 +7,7 @@
 
 ### 201 Module 01 - Linux Diagnostics and IT Service Delivery:
 1. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.1-%E2%80%90-Backup-Your-System)
-2. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.02-%E2%80%90-Dev-Tools)
+2. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.2-%E2%80%90-Dev-Tools)
 3. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.3-%E2%80%90-Issue-tracking-system)
 4. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.4-%E2%80%90-Troubleshooting-Techniques)
 5. [Windows Command Line Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.5-%E2%80%90-Windows-Command-Line-Tools)
