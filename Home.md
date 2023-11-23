@@ -6,25 +6,25 @@
 3. [Git Practice](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-Git-Practice)
 
 ### 201 Module 01 - Linux Diagnostics and IT Service Delivery:
-1. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.01---Backup-Your-System)
-2. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/02.-Dev-Tools)
-3. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/03.-Issue-tracking-system)
-4. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/04.-Troubleshooting-Techniques)
-5. [Windows Command Line Tools](https://github.com/Z-Zachattack/reading-notes/wiki/05.-Windows-Command-Line-Tools)
+1. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.1-%E2%80%90-Backup-Your-System)
+2. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.02-%E2%80%90-Dev-Tools)
+3. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.3-%E2%80%90-Issue-tracking-system)
+4. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.4-%E2%80%90-Troubleshooting-Techniques)
+5. [Windows Command Line Tools](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.5-%E2%80%90-Windows-Command-Line-Tools)
 
 ### 201 Module 02 - Windows Diagnostics:
-1. [Windows Security Center](https://github.com/Z-Zachattack/reading-notes/wiki/06.-Windows-Security-Center)
-2. [OS Upgrade and Remote Access](https://github.com/Z-Zachattack/reading-notes/wiki/07.-OS-Upgrade-and-Remote-Access)
-3. [System Log Analysis and Registry](https://github.com/Z-Zachattack/reading-notes/wiki/08.-System-Log-Analysis-and-Registry)
-4. [Workstation Deployment SOP](https://github.com/Z-Zachattack/reading-notes/wiki/09.-Workstation-Deployment-SOP)
-5. [Imaging, Backup, and Recovery](https://github.com/Z-Zachattack/reading-notes/wiki/10.-Imaging,-Backup,-and-Recovery)
+1. [Windows Security Center](https://github.com/Z-Zachattack/reading-notes/wiki/2.2.1-%E2%80%90-Windows-Security-Center)
+2. [OS Upgrade and Remote Access](https://github.com/Z-Zachattack/reading-notes/wiki/2.2.2-%E2%80%90-OS-Upgrade-and-Remote-Access)
+3. [System Log Analysis and Registry](https://github.com/Z-Zachattack/reading-notes/wiki/2.2.3-%E2%80%90-System-Log-Analysis-and-Registry)
+4. [Workstation Deployment SOP](https://github.com/Z-Zachattack/reading-notes/wiki/2.2.4-%E2%80%90-Workstation-Deployment-SOP)
+5. [Imaging, Backup, and Recovery](https://github.com/Z-Zachattack/reading-notes/wiki/2.2.5-%E2%80%90-Imaging,-Backup,-and-Recovery)
 
 ### 201 Module 03 - Software, Networking, Virtualization & Cloud Computing:
-1. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/11.-Data-Restoration,-Startup-Repair,-and-Secure-Disposal)
-2. [Virtualizing a Router with pfSense](https://github.com/Z-Zachattack/reading-notes/wiki/12.-Virtualizing-a-Router-with-pfSense)
-3. [Cloud Virtualization With AWS](https://github.com/Z-Zachattack/reading-notes/wiki/13.-Cloud-Virtualization-With-AWS)
-4. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/14.-Malware-Remediation-Tools-and-Techniques)\
-5.1. [Psychological Safety](https://github.com/Z-Zachattack/reading-notes/wiki/14.1.-Psychological-Safety)
+1. [Data Restoration, Startup Repair, and Secure Disposal](https://github.com/Z-Zachattack/reading-notes/wiki/2.3.1-%E2%80%90-Data-Restoration,-Startup-Repair,-and-Secure-Disposal)
+2. [Virtualizing a Router with pfSense](https://github.com/Z-Zachattack/reading-notes/wiki/2.3.2-%E2%80%90-Virtualizing-a-Router-with-pfSense)
+3. [Cloud Virtualization With AWS](https://github.com/Z-Zachattack/reading-notes/wiki/2.3.3-%E2%80%90-Cloud-Virtualization-With-AWS)
+4. [Malware Remediation Tools and Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/2.3.4-%E2%80%90-Malware-Remediation-Tools-and-Techniques)\
+4.1. [Psychological Safety](https://github.com/Z-Zachattack/reading-notes/wiki/2.3.4.1-%E2%80%90-Psychological-Safety)
 
 ### 301 - Prep Work
 
