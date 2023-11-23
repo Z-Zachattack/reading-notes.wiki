@@ -6,7 +6,7 @@
 3. [Git Practice](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-Git-Practice)
 
 ### 201 Module 01 - Linux Diagnostics and IT Service Delivery:
-1. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/01.-Backup-Your-System)
+1. [Backup Your System](https://github.com/Z-Zachattack/reading-notes/wiki/2.1.01---Backup-Your-System)
 2. [Dev Tools](https://github.com/Z-Zachattack/reading-notes/wiki/02.-Dev-Tools)
 3. [Issue tracking system](https://github.com/Z-Zachattack/reading-notes/wiki/03.-Issue-tracking-system)
 4. [Troubleshooting Techniques](https://github.com/Z-Zachattack/reading-notes/wiki/04.-Troubleshooting-Techniques)
