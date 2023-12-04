@@ -35,13 +35,13 @@
 4. [Routing](https://github.com/Z-Zachattack/reading-notes/wiki/3.1.4-%E2%80%90-Routing)
 5. [Virtual Private Network (VPN) Tunnel](https://github.com/Z-Zachattack/reading-notes/wiki/3.1.5-%E2%80%90-Virtual-Private-Network-(VPN)-Tunnel)
 
-### 301 - Module 02 - Networking Tools, Concepts, and Fundamentals
+### 301 - Module 02 - Network Infrastructure Design and Implementation
 1. [Network Address Translation](https://github.com/Z-Zachattack/reading-notes/wiki/3.2.1-%E2%80%90-Network-Address-Translation)
 2. [Web Server Deployment](https://github.com/Z-Zachattack/reading-notes/wiki/3.2.2-%E2%80%90-Web-Server-Deployment)
 3. [RADIUS Authentication](https://github.com/Z-Zachattack/reading-notes/wiki/3.2.3-%E2%80%90-RADIUS-Authentication)
 4. [Traffic Mirroring](https://github.com/Z-Zachattack/reading-notes/wiki/3.2.4-%E2%80%90-Traffic-Mirroring)
 5. [Virtual Private Cloud (VPC)](https://github.com/Z-Zachattack/reading-notes/wiki/3.2.5-%E2%80%90-Virtual-Private-Cloud-(VPC))
-### 301 - Module 01 - Networking Tools, Concepts, and Fundamentals
+### 301 - Module 03 - Server Administration, Active Directory, and User Management
 1. [Windows Server](https://github.com/Z-Zachattack/reading-notes/wiki/3.3.1-%E2%80%90-Windows-Server)
 2. [Domain Controller](https://github.com/Z-Zachattack/reading-notes/wiki/3.3.2-%E2%80%90-Domain-Controller)
 3. [Active Directory](https://github.com/Z-Zachattack/reading-notes/wiki/3.3.3-%E2%80%90-Active-Directory)
