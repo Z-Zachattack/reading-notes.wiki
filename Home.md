@@ -1,5 +1,5 @@
-## Table of Contents:
-### 201 - Prep Work:
+## Table of Contents
+### 201 - Prep Work
 
 1. [reading-notes](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-reading%E2%80%90notes)
 2. [AI and Prompt Engineering](https://github.com/Z-Zachattack/reading-notes/wiki/Prep:-AI-and-Prompt-Engineering)
